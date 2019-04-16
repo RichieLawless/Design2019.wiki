@@ -15,7 +15,7 @@ Tech Stack:
 * Jira planning tools
 * Visual Studio
 
-Creators: Rich Lawless | Stephan Duroseau (https://github.com/SJDuro45)
+Creators: Rich Lawless(https://github.com/RichieLawless) | Stephan Duroseau (https://github.com/SJDuro45)
 
 
 
